@@ -1,0 +1,6 @@
+{
+  "name": "Rudra's Channel Hub",
+  "description": "Secure central hub to explore and join Rudra's official communities across Telegram and WhatsApp: Cyber Kitty Hub, Cyber Scam Alerts, and Termux Elite Tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
