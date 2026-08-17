@@ -5,10 +5,10 @@ import { Channel } from './types';
 import CyberParticles from './components/CyberParticles';
 import ChannelCard from './components/ChannelCard';
 
-// Path references to generated image assets 
-const cyberKittyLogo = '/src/assets/images/cyber_kitty_hub_1781604804856.jpg';
-const cyberScamLogo = '/src/assets/images/cyber_scam_alerts_1781604824005.jpg';
-const termuxLogo = '/src/assets/images/termux_elite_tools_1781604844959.jpg';
+// Image asset imports
+import cyberKittyLogo from './assets/images/cyber_kitty_hub_1781604804856.jpg';
+import cyberScamLogo from './assets/images/cyber_scam_alerts_1781604824005.jpg';
+import termuxLogo from './assets/images/termux_elite_tools_1781604844959.jpg';
 
 export default function App() {
   const [theme] = useState<'dark' | 'light'>('dark');
